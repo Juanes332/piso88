@@ -1,0 +1,38 @@
+.bajada {
+  margin-top: 6px;
+  font-size: 17px;
+}
+.captura {
+  gap: 8px;
+}
+.seccion-tareas > h2 {
+  margin-bottom: 6px;
+}
+#sm h1 {
+  font-size: 30px;
+}
+#mgr > b {
+  text-align: center;
+}
+.cierre {
+  background: var(--deep);
+  color: #fff;
+}
+.cierre > .g {
+  gap: 6px;
+  flex-basis: 240px;
+}
+.pendiente {
+  margin-top: 8px;
+}
+.pendiente select {
+  width: auto;
+}
+.casilla {
+  display: flex;
+}
+.casilla input {
+  width: 24px;
+  min-height: 24px;
+  accent-color: var(--acc);
+}

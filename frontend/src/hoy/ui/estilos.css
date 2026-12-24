@@ -1,0 +1,29 @@
+.captura.card {
+  gap: 10px;
+  margin-top: -40px;
+}
+.agua b {
+  font-size: 32px;
+}
+.agua .g,
+.calma .g {
+  gap: 8px;
+}
+.calma > .ar {
+  width: 84px;
+  flex: none;
+}
+#hi .row {
+  margin-top: 10px;
+}
+.ritmo {
+  text-align: center;
+}
+.ritmo.num {
+  font-size: 28px;
+}
+/* Asoma por encima del apartamento. */
+.captura.card {
+  position: relative;
+  z-index: 1;
+}

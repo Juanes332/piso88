@@ -1,0 +1,37 @@
+#aqs svg,
+.pet svg {
+  width: 96px;
+  max-width: 100%;
+}
+.hc .abrir {
+  text-align: left;
+  padding: 0;
+}
+.hc .editar {
+  width: 44px;
+  font-size: 22px;
+  font-weight: 700;
+}
+.hc .version .bar {
+  height: 10px;
+}
+.hc .version p {
+  margin-top: 4px;
+}
+.wk7 button:disabled {
+  opacity: 0.4;
+}
+.detalle-habito .pet {
+  width: 130px;
+  margin: auto;
+}
+.detalle-habito .pet svg {
+  margin: auto;
+}
+.detalle-habito .kp {
+  text-align: center;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.detalle-habito .dz button:disabled {
+  opacity: 0.35;
+}

@@ -1,0 +1,24 @@
+# Dependencias y salidas
+node_modules/
+dist/
+test-results/
+playwright-report/
+.pnpm-store/
+.tanstack/
+
+# Secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Respaldos de la base: llevan datos personales
+*.dump
+*.sql.gz
+respaldos/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

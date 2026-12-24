@@ -1,0 +1,15 @@
+#cats {
+  gap: 12px;
+}
+#tank p {
+  font-weight: 600;
+}
+#tank .tx > :first-child,
+#tank .big {
+  font-weight: 700;
+}
+#aho button {
+  width: 100%;
+  text-align: left;
+  padding: 6px 0;
+}

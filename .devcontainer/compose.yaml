@@ -1,0 +1,35 @@
+name: piso88-dev
+services:
+  dev:
+    build: { context: .., target: dev }
+    image: piso88-dev:latest
+    init: true
+    command: sleep infinity
+    volumes:
+      - ..:/workspace
+      - node_modules:/workspace/frontend/node_modules
+      - caches:/caches
+    ports: ["127.0.0.1:5173:5173"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    environment:
+      DATABASE_URL: postgres://piso88:dev@db:5432/piso88
+      # Las pruebas de navegador abren muchas cuentas seguidas.
+      INTENTOS_POR_MINUTO: "1000"
+      # Testcontainers crea contenedores hermanos en el Docker del anfitrión.
+      TESTCONTAINERS_HOST_OVERRIDE: host.docker.internal
+    depends_on:
+      db: { condition: service_healthy }
+  db:
+    image: postgres:18-alpine
+    environment: { POSTGRES_USER: piso88, POSTGRES_DB: piso88, POSTGRES_PASSWORD: dev }
+    volumes: ["datos:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "piso88"]
+      interval: 5s
+      retries: 10
+      start_period: 30s
+      start_interval: 1s
+volumes:
+  datos:
+  node_modules:
+  caches:

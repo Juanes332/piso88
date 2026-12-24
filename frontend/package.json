@@ -1,0 +1,42 @@
+{
+  "name": "piso88",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "tipos": "tsc --noEmit",
+    "test": "vitest run",
+    "capas": "depcruise src --config .dependency-cruiser.cjs",
+    "e2e": "playwright test",
+    "formato": "prettier --write src e2e *.ts",
+    "formato:revisar": "prettier --check src e2e *.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-form": "1.33.6",
+    "@tanstack/react-query": "5.108.9",
+    "@tanstack/react-router": "1.171.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource/chakra-petch": "5.3.1",
+    "@fontsource/jersey-15": "5.3.1",
+    "@playwright/test": "1.66.1",
+    "@tanstack/router-plugin": "1.170.1",
+    "@testcontainers/postgresql": "12.2.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "dependency-cruiser": "18.9.1",
+    "prettier": "3.10.3",
+    "testcontainers": "12.2.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  }
+}

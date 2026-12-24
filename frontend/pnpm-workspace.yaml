@@ -1,0 +1,9 @@
+packages:
+  - .
+# Ninguno de estos scripts hace falta: son extras nativos y asistentes opcionales.
+allowBuilds:
+  '@tanstack/react-router': false
+  '@tanstack/router-plugin': false
+  cpu-features: false
+  protobufjs: false
+  ssh2: false

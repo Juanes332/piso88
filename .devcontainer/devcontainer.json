@@ -1,0 +1,17 @@
+{
+  "name": "Piso 88",
+  "dockerComposeFile": "compose.yaml",
+  "service": "dev",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "vscode",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {}
+  },
+  "postCreateCommand": {
+    "interfaz": "cd frontend && CI=true pnpm install --frozen-lockfile",
+    "servidor": "cd backend && for i in 1 2 3; do go mod download && exit 0; sleep 3; done; exit 1"
+  },
+  "customizations": {
+    "vscode": { "extensions": ["golang.go", "esbenp.prettier-vscode", "ms-playwright.playwright"] }
+  }
+}

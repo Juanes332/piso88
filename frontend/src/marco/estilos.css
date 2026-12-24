@@ -1,0 +1,48 @@
+/* Los avisos usan la capa superior del navegador para verse sobre los diálogos. */
+#toast,
+#sysp {
+  inset: auto;
+  margin: 0;
+  border: 0;
+  left: 50%;
+}
+#toast {
+  bottom: 92px;
+}
+#sysp {
+  top: 18vh;
+}
+#toast:not(:has(button)) {
+  padding-right: 18px;
+}
+.card.hondo {
+  background: var(--deep);
+  color: #fff;
+}
+.centro {
+  text-align: center;
+}
+.hg.notas {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+.notas .hb {
+  text-align: left;
+  --f: 0;
+  overflow-wrap: anywhere;
+}
+#crd {
+  font-size: 16px;
+}
+.stackg.rango {
+  gap: 8px;
+}
+.rango h2 {
+  font-size: clamp(30px, 7vw, 42px);
+}
+.energia h3 {
+  font-size: 26px;
+}
+.energia .bar {
+  background: #14132b;
+  margin-top: 6px;
+}

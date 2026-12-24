@@ -1,0 +1,21 @@
+.bk img {
+  object-fit: cover;
+}
+#bh h2 {
+  font-size: clamp(26px, 6vw, 36px);
+}
+#bh .b2 {
+  justify-self: start;
+  color: var(--ink);
+}
+.rd > div {
+  gap: 8px;
+  align-content: center;
+}
+.rd .num {
+  font-size: 28px;
+  font-weight: 700;
+}
+.rd .num span {
+  font-size: 17px;
+}

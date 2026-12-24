@@ -1,0 +1,14 @@
+.elementos .sb {
+  padding-left: 4px;
+  font-size: 16px;
+}
+.elementos form {
+  margin-top: 8px;
+}
+.elementos .limpiar {
+  font-weight: 700;
+  padding: 0 4px;
+}
+#lss .editar {
+  font-weight: 700;
+}

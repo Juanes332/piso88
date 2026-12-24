@@ -1,0 +1,111 @@
+.mu-morada {
+  background: #3a2456;
+  color: #fff;
+}
+.mu-onda {
+  background: var(--deep);
+  color: #fff;
+}
+.mu-corto {
+  gap: 10px;
+}
+.mu-fuerte {
+  font-weight: 700;
+}
+.mu-medio {
+  flex-basis: 180px;
+}
+.mu-artista {
+  width: 52px;
+  flex: none;
+}
+.mu-funda {
+  width: 48px;
+  flex: none;
+}
+.mu-animo {
+  width: 34px;
+}
+.mu-dia {
+  margin: 14px 0 4px;
+}
+.mu-dia + .it,
+.mu-sin-linea {
+  border: 0;
+}
+.mu-quitar {
+  width: 44px;
+  font-size: 22px;
+}
+.mu-titulo {
+  font-size: clamp(26px, 6vw, 38px);
+  overflow-wrap: anywhere;
+}
+.mu-detalle {
+  font-weight: 600;
+  opacity: 0.85;
+}
+.mu-volumen {
+  flex-basis: 110px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.mu-rotulo {
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+#deck .pb[aria-pressed='true'] {
+  background: #ffc27a;
+  color: #14132b;
+}
+.mu-subir {
+  position: relative;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.mu-subir input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  opacity: 0;
+  padding: 0;
+  border: 0;
+}
+.mu-subir:focus-within {
+  outline: 3px solid var(--ink);
+  outline-offset: -5px;
+}
+.hg.mu-playlists {
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+.mu-playlist {
+  text-align: left;
+  padding: 0;
+}
+.mu-pulsos {
+  font-size: 44px;
+  font-weight: 700;
+}
+.mu-pulsos small {
+  font-size: 18px;
+}
+.mu-compas select {
+  width: auto;
+}
+.mu-sesion {
+  flex-basis: 220px;
+}
+.mu-cronometro {
+  font-size: 40px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+.mu-canciones {
+  white-space: pre-line;
+}
+.mu-lista {
+  --f: 0;
+}
