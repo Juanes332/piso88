@@ -132,3 +132,7 @@ docker exec -u vscode -w /workspace/frontend piso88-dev-dev-1 node e2e/capturas.
 
 - No hay recuperación de contraseña por correo.
 - Las canciones subidas y el temporizador se quedan en cada navegador.
+
+## Licencia
+
+[MIT](LICENSE).
